@@ -1,0 +1,45 @@
+
+/* Small React project navigation; original page styling is retained in legacy.css. 
+.project-switcher {
+  position: relative;
+  z-index: 1000;
+  background: #071d42;
+  color: #fff;
+  border-bottom: 3px solid #f9b500;
+  font: 600 13px/1.4 Arial, sans-serif;
+}
+.switcher-inner {
+  max-width: 1140px;
+  min-height: 48px;
+  margin: 0 auto;
+  padding: 7px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.switcher-brand { font-weight: 900; letter-spacing: .5px; white-space: nowrap; }
+.switcher-brand b { color: #f9b500; }
+.switcher-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.switcher-actions button {
+  border: 1px solid rgba(255,255,255,.4);
+  color: #fff;
+  background: transparent;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font: inherit;
+}
+.switcher-actions button.active,
+.switcher-actions button:hover { color: #071d42; background: #f9b500; border-color: #f9b500; }
+.legacy-page { min-height: 100vh; }
+@media(max-width:520px) {
+  .switcher-inner { align-items: flex-start; flex-direction: column; }
+  .switcher-actions { width: 100%; }
+  .switcher-actions button { flex: 1; }
+}*/
+
+/* React wrapper: keep the original Daily Haulage design in legacy.css */
+#root { min-height: 100vh; }
+.legacy-page { min-height: 100vh; }
+

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+chatbot/node_modules/
+landing-page/node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build outputs
+dist/
+landing-page/dist/
+
+# Runtime & customer data
+chatbot/data/conversations.json
+chatbot/data/customer_leads.json
+chatbot/data/fleet_partner_enquiries.json
+chatbot/data/management_alerts.json
+*.log
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+staging-package/
