@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import "./ChatbotWidget.css";
 
-const CHATBOT_EMBED_URL = import.meta.env.DEV
-  ? "http://localhost:3000/embed.html"
-  : "https://daily-haulage-ai-assistant.onrender.com/embed.html";
+const CHATBOT_EMBED_URL = import.meta.env.VITE_CHATBOT_EMBED_URL || (
+  import.meta.env.DEV
+    ? "http://localhost:3000/embed.html"
+    : "https://daily-haulage-ai-assistant.onrender.com/embed.html"
+);
 const WELCOME_MESSAGE = "Hello! Welcome to Daily Haulage. How can I help you today?";
 
 export default function ChatbotWidget() {

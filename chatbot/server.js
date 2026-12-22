@@ -41,7 +41,7 @@ const MIME_TYPES = {
 const SECURITY_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'strict-origin-when-cross-origin',
-  'Content-Security-Policy': "default-src 'self'; img-src 'self' data:; media-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'self' https://www.dailyhaulage.in https://dailyhaulage.in https://dailyhaulage-landing-page.vercel.app http://localhost:5173 http://localhost:4173;"
+  'Content-Security-Policy': "default-src 'self'; img-src 'self' data:; media-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'self' https://www.dailyhaulage.in https://dailyhaulage.in https://staging.dailyhaulage.in https://dailyhaulage-landing-page.vercel.app http://localhost:5173 http://localhost:4173;"
 };
 
 function sendJson(res, statusCode, data, headers = {}) {
