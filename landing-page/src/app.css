@@ -43,3 +43,24 @@
 #root { min-height: 100vh; }
 .legacy-page { min-height: 100vh; }
 
+/* Brightness and visibility improvements */
+header .brand img {
+  filter: brightness(1.18) contrast(1.12);
+}
+
+.head h2,
+.steps h3,
+.cols h3,
+.card h3 {
+  color: #124596;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .head h2,
+  :root:not([data-theme="light"]) .steps h3,
+  :root:not([data-theme="light"]) .cols h3,
+  :root:not([data-theme="light"]) .card h3 {
+    color: #ffffff;
+  }
+}
+
